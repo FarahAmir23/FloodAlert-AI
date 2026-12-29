@@ -1,33 +1,29 @@
 # FloodAlert AI – MVP Files
 
-## 1. Overview
+## Overview
 
-This folder contains the MVP materials and supporting documentation for FloodAlert AI Version 2.
+This folder contains the exported Voiceflow project and access link for FloodAlert AI MVP Version 2.
 
-## 2. Development Platform
+## Project Files
 
-FloodAlert AI was developed using Voiceflow, a low-code platform that supports the development of conversational AI assistants.
+### Voiceflow Project Export
 
-## 3. MVP Components
+The `.vf` file contains the exported FloodAlert AI chatbot project developed using Voiceflow.
 
-The MVP consists of:
+### Chatbot Access Link
 
-- AI chatbot interface.
-- Conversational workflow.
-- System Prompt Version 1.
-- Improved System Prompt Version 2.
-- Flood safety response guidelines.
+Users can access the FloodAlert AI chatbot through the following link:
 
-## 4. Project Access
+https://creator.voiceflow.com/share/6b07ee30bd841828cb802aa8/environment/main/draft
 
-The FloodAlert AI prototype is hosted on Voiceflow.
+## Platform
 
-**Voiceflow Project Link:** [https://creator.voiceflow.com/share/6b07ee30bd841828cb802aa8/environment/main/draft]
+Voiceflow
 
-## 5. Supporting Materials
+## MVP Version
 
-Screenshots of the chatbot interface and workflow will be included in this folder as supporting evidence of the MVP development.
+Version 2
 
-## 6. Project Files
+## Purpose
 
-The original chatbot is maintained on the Voiceflow platform. Supporting prompts and documentation are stored separately in this GitHub repository.
+To provide users in Malaysia with practical flood safety information and guidance before, during and after flood incidents.
